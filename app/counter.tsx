@@ -11,8 +11,9 @@ export function Counter() {
       <div className="flex items-center gap-3">
         <button
           type="button"
-          onClick={() => setCount((value) => value - 1)}
-          className="rounded-md bg-foreground px-4 py-2 text-background"
+          onClick={() => setCount((value) => Math.max(0, value - 1))}
+          disabled={count === 0}
+          className="rounded-md bg-foreground px-4 py-2 text-background disabled:cursor-not-allowed disabled:opacity-50"
         >
           Decrement
         </button>

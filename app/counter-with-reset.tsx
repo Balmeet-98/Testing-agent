@@ -8,7 +8,7 @@ export function CounterWithReset() {
   const [resetKey, setResetKey] = useState(0);
 
   return (
-    <div className="flex flex-col items-center gap-4">
+    <div className="mx-auto flex w-full max-w-md flex-col items-center gap-4 sm:gap-5">
       <Counter key={resetKey} />
       <ResetButton onReset={() => setResetKey((value) => value + 1)} />
     </div>
